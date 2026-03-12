@@ -8,7 +8,7 @@ Veritabanı sunucusuna ihtiyaç duymadan, `.exe` dosyasının taşındığı her
 
 * **Taşınabilir Veritabanı (Auto-Build):** Sistem ilk kez çalıştırıldığında `veritabani.db` dosyası yoksa, FireDAC üzerinden SQLite veritabanını ve birbiriyle ilişkili tüm tabloları (Foreign Keys) otomatik olarak saniyeler içinde inşa eder.
 * **Gelişmiş Hareket Yönetimi:** Müşterilere ait Girdi ve Çıktı hareketlerini tarihe göre kaydeder.
-* **Akıllı Bakiye/Stok Hesaplama:** SQL `SUM` ve `COALESCE` fonksiyonları ile binlerce kaydı saniyeler içinde toplayarak müşterinin elindeki net ürünü/bakiyeyi hesaplar.
+* **Akıllı Stok Hesaplama:** SQL `SUM` ve `COALESCE` fonksiyonları ile binlerce kaydı saniyeler içinde toplayarak müşterinin elindeki net ürünü hesaplar.
 * **Müşteri ve Ürün Gruplama:** Özel Kod (Grup) sistemiyle müşterileri ve hareketleri sınıflandırma imkanı.
 * **Excel'e Dışa Aktarma (XML Spreadsheet):** Yüklü kütüphanelere (OLE/COM) ihtiyaç duymadan, hedefin bilgisayarında Excel kurulu olmasa dahi kusursuz çalışan, Türkçe karakter uyumlu XML Tablo formatında tüm verileri dışa aktarır.
 
@@ -17,7 +17,6 @@ Veritabanı sunucusuna ihtiyaç duymadan, `.exe` dosyasının taşındığı her
 * **Dil / IDE:** Delphi / Embarcadero RAD Studio
 * **Veritabanı:** SQLite
 * **Veri Bağlantı Katmanı:** FireDAC (TFDConnection, TFDQuery, TFDCommand)
-* **Versiyon Kontrolü:** Git & GitHub
 
 ## 📂 Veritabanı Yapısı (Şema)
 
